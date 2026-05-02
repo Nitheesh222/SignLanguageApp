@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+data/
+data.pickle
+model.p
+cnn_model.keras
+hand_landmarker.task
